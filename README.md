@@ -1,6 +1,6 @@
 # Offline nonlinear feedrate optimization for CNC toolpaths
 
-This repository accompanies *Offline Nonlinear Feedrate Optimization with Analytic Derivatives and Machine-Dynamic Constraints*. It provides the MATLAB implementation and three experiments for studying how the choice of objective and the machine-axis constraints affect feedrate, machining time, and predicted contour accuracy.
+This repository accompanies *Offline Nonlinear Feedrate Optimization with Analytic Derivatives and Machine-Dynamic Constraints* (paper under review). It provides the MATLAB implementation and three experiments for studying how the choice of objective and the machine-axis constraints affect feedrate, machining time, and predicted contour accuracy.
 
 The examples start from planar position setpoints recorded from the FAGOR Virtual CNC. The code fits a spline to the setpoints and represents squared feedrate, $q(s)=\dot{s}^{2}$, as a cubic B-spline in toolpath arclength $s$. It optimizes the spline coefficients subject to the programmed feedrate and the axial velocity, acceleration, and jerk limits. An optional constraint bounds the predicted quasi-static tracking error on each axis. For long paths, the solver optimizes initial segments and then joins their profiles by solving shorter connection problems.
 
@@ -81,9 +81,7 @@ To adapt an example, start with the corresponding main script. The bundled MAT i
 
 ## Citation
 
-If you use the method or these experiments, please cite the accompanying paper and identify the repository release or commit used for your results.
-
-Petr Petráček, Xavier Beudaert, Jan Uhlíř, and Matěj Sulitka. *Offline Nonlinear Feedrate Optimization with Analytic Derivatives and Machine-Dynamic Constraints*.
+If you use the method or these experiments, please cite the authors and identify the repository release or commit used for your results. The accompanying paper is currently under review. If the paper gets published, the corresponding citation will be specified here.
 
 ## License and third-party components
 
